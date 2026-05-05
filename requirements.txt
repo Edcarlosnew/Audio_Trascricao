@@ -1,0 +1,23 @@
+openai-whisper
+torch
+edge-tts
+pydub
+yt-dlp
+
+
+# 1. Inicia o Git na pasta
+git init
+
+# 2. Adiciona os arquivos (o .gitignore vai impedir que os vídeos subam)
+git add .
+
+# 3. Salva a versão atual
+git commit -m "Projeto IA: Transcritor, Dublador e Downloader configurados"
+
+# 4. Cria a conexão com o GitHub
+# ATENÇÃO: Substitua o link abaixo pelo link do repositório vazio que você criou no GitHub
+git remote add origin https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
+
+# 5. Envia para a nuvem
+git branch -M main
+git push -u origin main

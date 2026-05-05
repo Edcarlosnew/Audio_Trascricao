@@ -1,0 +1,25 @@
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Arquivos de mídia e temporários (Baseado nos seus scripts)
+temp_segments/
+Videos_Dublados/
+Audios_Voz_PT/
+Textos_TXT/
+Concluidos/
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.pt
+
+# Configurações de IDE e SO
+.vscode/
+.DS_Store
